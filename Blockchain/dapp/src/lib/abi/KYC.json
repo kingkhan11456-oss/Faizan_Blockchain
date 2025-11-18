@@ -1,0 +1,69 @@
+[
+  {
+    "inputs": [],
+    "name": "certificateCount",
+    "outputs": [
+      { "internalType": "uint256", "name": "", "type": "uint256" }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [{ "internalType": "address", "name": "", "type": "address" }],
+    "name": "certificates",
+    "outputs": [
+      { "internalType": "string", "name": "ipfsUrl", "type": "string" },
+      { "internalType": "uint8", "name": "status", "type": "uint8" },
+      { "internalType": "address", "name": "submittedBy", "type": "address" },
+      { "internalType": "address", "name": "verifiedBy", "type": "address" }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [{ "internalType": "uint256", "name": "", "type": "uint256" }],
+    "name": "industries",
+    "outputs": [
+      { "internalType": "address", "name": "", "type": "address" }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [{ "internalType": "string", "name": "ipfsUrl", "type": "string" }],
+    "name": "submitCertificate",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      { "internalType": "address", "name": "industry", "type": "address" },
+      { "internalType": "uint8", "name": "status", "type": "uint8" }
+    ],
+    "name": "verifyCertificate",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  },
+  {
+    "anonymous": false,
+    "inputs": [
+      { "indexed": true, "internalType": "address", "name": "industry", "type": "address" },
+      { "indexed": false, "internalType": "string", "name": "ipfsUrl", "type": "string" }
+    ],
+    "name": "CertificateSubmitted",
+    "type": "event"
+  },
+  {
+    "anonymous": false,
+    "inputs": [
+      { "indexed": true, "internalType": "address", "name": "government", "type": "address" },
+      { "indexed": true, "internalType": "address", "name": "industry", "type": "address" },
+      { "indexed": false, "internalType": "uint8", "name": "status", "type": "uint8" }
+    ],
+    "name": "CertificateVerified",
+    "type": "event"
+  }
+]
+
